@@ -9,7 +9,7 @@ Membuat form input dalam file HTML dengan nama mhs.html
 Kemudian membuat file php dengan nama mhs.php untuk menangani input
 ![image](https://user-images.githubusercontent.com/62322596/84566642-1c085400-ad9d-11ea-8b58-0ec7e0a2b947.png)
 
-Kemudian menyimpan file html dan file php dalam folfer htdocs dan membuat forder dengan nama latihan1.
+Kemudian menyimpan file html dan file php dalam folder htdocs dan membuat folder dengan nama latihan1.
 Untuk menjalankan Kedua file tersebut buka xampp dan aktifkan agar localhost dapat berjalan.
 Setelah program diletakkan di folder tersebut, kemudian menjalankan web browser dengan alamat : http://http:localhost/latihan1/mhs.html
 
@@ -22,14 +22,14 @@ Tampilan output pada browser :
 ### Latihan 2
 
 ***
-Untuk Latihan 2 Hampir sama dengan Latihan 1 hanya saja ada tambahan kode program pada latihan 2.
+Untuk Latihan 2 hampir sama dengan Latihan 1 hanya saja ada tambahan kode program pada latihan 2.
 Membuat form input dalam file HTML dengan nama mhs.html
 ![image](https://user-images.githubusercontent.com/62322596/84567038-368ffc80-ada0-11ea-921e-6641e36bad16.png)
 
 Kemudian membuat file php dengan nama mhs.php untuk menangani input
 ![image](https://user-images.githubusercontent.com/62322596/84567539-96d46d80-ada3-11ea-88f3-46d3a1d8122c.png)
 
-Kemudian menyimpan file html dan file php dalam folfer htdocs dan membuat forder dengan nama latihan2.
+Kemudian menyimpan file html dan file php dalam folder htdocs dan membuat folder dengan nama latihan2.
 Setelah program diletakkan di folder tersebut, kemudian menjalankan web browser dengan alamat : http://http:localhost/latihan2/mhs.html
 
 Tampilan output pada browser : 
